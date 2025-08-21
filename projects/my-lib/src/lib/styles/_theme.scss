@@ -1,0 +1,16 @@
+@use '@angular/material' as mat;
+
+@include mat.core();
+
+:root {
+  @include mat.theme((
+    color: (
+      theme-type: light,
+      // swap palettes as needed
+      primary: mat.$indigo-palette,
+      tertiary: mat.$orange-palette
+    ),
+    typography: mat.$m3-typography,
+    density: 0
+  ));
+}
