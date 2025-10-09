@@ -1,0 +1,8 @@
+{
+  "codeConnect": {
+    "include": ["projects/my-lib/src/figma/**/*.figma.ts"],
+    "exclude": [],
+    "label": "Resilinc Test Angular Library",
+    "docs": "https://github.com/beluvely/my-library-project"
+  }
+}

@@ -1,8 +1,0 @@
-{
-  "platform": "web",
-  "codeConnectFiles": ["src/figma/**/*.figma.ts"],
-  "documentUrlSubstitutions": {
-    "J49dIDcLpCNY1XWo6GJ8v9": "J49dIDcLpCNY1XWo6GJ8v9"
-  },
-  "repositoryUrl": "https://github.com/beluvely/my-library-project"
-}

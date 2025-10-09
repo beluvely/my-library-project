@@ -1,16 +1,64 @@
-@use '@angular/material' as mat;
-
-@include mat.core();
-
+// Custom CSS variables for your components
 :root {
-  @include mat.theme((
-    color: (
-      theme-type: light,
-      // swap palettes as needed
-      primary: mat.$indigo-palette,
-      tertiary: mat.$orange-palette
-    ),
-    typography: mat.$m3-typography,
-    density: 0
-  ));
+  // Material Design 3 Design Tokens from Figma
+  --m3-sys-light-on-surface: #1D1B20;
+  --m3-sys-light-on-surface-variant: #49454F;
+  --m3-sys-light-surface: #FEF7FF;
+  --m3-sys-light-error: #B3261E;
+  --m3-sys-light-primary: #6750A4;
+  --m3-sys-light-outline: #79747e;
+  --m3-sys-light-surface-container-highest: #E6E0E9;
+  --m3-state-layers-light-onSurface-opacity-0-08: rgba(29, 27, 32, 0.08);
+  --m3-state-layers-light-onSurface-opacity-0-10: rgba(29, 27, 32, 0.1);
+
+  // Typography tokens
+  --m3-body-large-font: 'Roboto', sans-serif;
+  --m3-body-large-size: 16px;
+  --m3-body-large-weight: 400;
+  --m3-body-large-line-height: 24px;
+  --m3-body-large-tracking: 0.5px;
+
+  --m3-body-small-font: 'Roboto', sans-serif;
+  --m3-body-small-size: 12px;
+  --m3-body-small-weight: 400;
+  --m3-body-small-line-height: 16px;
+  --m3-body-small-tracking: 0.4px;
+
+  // Label typography tokens from Figma
+  --m3-label-medium-font: 'Roboto', sans-serif;
+  --m3-label-medium-size: 12px;
+  --m3-label-medium-weight: 500;
+  --m3-label-medium-line-height: 16px;
+  --m3-label-medium-tracking: 0.5px;
+
+  --m3-label-small-font: 'Roboto', sans-serif;
+  --m3-label-small-size: 11px;
+  --m3-label-small-weight: 500;
+  --m3-label-small-line-height: 16px;
+  --m3-label-small-tracking: 0.5px;
+
+  // Navigation-specific color tokens
+  --m3-sys-light-secondary: #625B71;
+  --m3-sys-light-secondary-container: #E8DEF8;
+  --m3-sys-light-on-secondary-container: #4A4459;
+  --m3-state-layers-light-onSecondaryContainer-opacity-0-08: rgba(74, 68, 89, 0.08);
+  --m3-state-layers-light-onSecondaryContainer-opacity-0-10: rgba(74, 68, 89, 0.1);
+
+  // FAB component color tokens
+  --m3-sys-light-primary-container: #EADDFF;
+  --m3-sys-light-on-primary-container: #21005D;
+  --m3-sys-light-on-primary: #FFFFFF;
+  --m3-sys-light-on-secondary: #FFFFFF;
+  --m3-sys-light-tertiary: #7D5260;
+  --m3-sys-light-tertiary-container: #FFD8E4;
+  --m3-sys-light-on-tertiary-container: #31111D;
+  --m3-sys-light-on-tertiary: #FFFFFF;
+
+  // State layer tokens for FAB
+  --m3-state-layers-light-onPrimaryContainer-opacity-0-08: rgba(33, 0, 93, 0.08);
+  --m3-state-layers-light-onPrimaryContainer-opacity-0-10: rgba(33, 0, 93, 0.1);
+  --m3-state-layers-light-onPrimary-opacity-0-08: rgba(255, 255, 255, 0.08);
+  --m3-state-layers-light-onSecondary-opacity-0-08: rgba(255, 255, 255, 0.08);
+  --m3-state-layers-light-onTertiary-opacity-0-08: rgba(255, 255, 255, 0.08);
+  --m3-state-layers-light-onTertiaryContainer-opacity-0-08: rgba(49, 17, 29, 0.08);
 }
